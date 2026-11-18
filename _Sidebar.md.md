@@ -1,0 +1,30 @@
+# 📚 Навигация
+
+## Основное
+- [🚀 Старт](Старт)
+- [🗺️ Схема сущностей](Схема-сущностей)
+
+## Сущности
+- [Users](Entity-Users)
+- [Students](Entity-Students)
+- [Teachers](Entity-Teachers)
+- [Parents](Entity-Parents)
+- [Student_parents](Entity-Student_parents)
+- [Positions](Entity-Positions)
+- [Specialties](Entity-Specialties)
+- [Groups](Entity-Groups)
+- [Subjects](Entity-Subjects)
+- [Courses](Entity-Courses)
+- [Curricula](Entity-Curricula)
+- [Classrooms](Entity-Classrooms)
+- [Lessons](Entity-Lessons)
+- [Schedule](Entity-Schedule)
+- [Grades](Entity-Grades)
+- [Attendance](Entity-Attendance)
+- [Homework](Entity-Homework)
+- [Homework_submissions](Entity-Homework_submissions)
+- [Exams](Entity-Exams)
+- [Exam_results](Entity-Exam_results)
+- [Payments](Entity-Payments)
+- [Staff_attendance](Entity-Staff_attendance)
+- [Announcements](Entity-Announcements)
